@@ -1,0 +1,25 @@
+:root {
+  --char: #232220;
+  --char2: #181716;
+  --bord: #7d2630;
+  --cream: #f3e9d8;
+  --cream2: #e8d9bd;
+  --red: #b3202a;
+  --gold: #c9a24d;
+  --poster-yel: #f2b632; /* only for the promo card */
+  --wood: #6b4423;
+  /* text tints: 3 tokens */
+  --on-dark: #f3e9d8;
+  --on-dark-muted: #d8ccb4;
+  --on-light-muted: #4d4137;
+  --display: Georgia, "Palatino Linotype", Palatino, "Book Antiqua", serif;
+  /* script accent: Windows, Android-less fallbacks for Apple, then generic cursive */
+  --hand: "Segoe Script", "Bradley Hand", "Snell Roundhand", "Apple Chancery", cursive;
+  /* poster / condensed (promo card only) */
+  --poster: "Haettenschweiler", "Arial Narrow Bold", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --pad: clamp(18px, 5vw, 84px);
+  /* horizontal gutter: backgrounds stay full-bleed, content is capped at 1440px and centered */
+  --gutter: max(var(--pad), calc((100% - 1440px) / 2));
+  --gingham: linear-gradient(90deg, rgba(179, 32, 42, .5) 50%, transparent 50%), linear-gradient(rgba(179, 32, 42, .5) 50%, transparent 50%);
+}
